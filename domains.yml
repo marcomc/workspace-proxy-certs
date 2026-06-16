@@ -1,0 +1,10 @@
+attributes:
+  global:
+    service:
+      proxy:
+        domains:
+          marcomc-dev:
+            name: dev.marcomc.com
+            https:
+              crt: https://raw.githubusercontent.com/marcomc/workspace-proxy-certs/main/certs/dev.marcomc.com/fullchain.pem
+              key: https://raw.githubusercontent.com/marcomc/workspace-proxy-certs/main/certs/dev.marcomc.com/privkey.pem
